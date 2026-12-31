@@ -1,0 +1,16 @@
+[Unit]
+Description=Privakit P2P signaling service
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/home/ubuntu/privakit
+Environment=PORT=8788
+Environment=HOST=127.0.0.1
+ExecStart=/usr/bin/node /home/ubuntu/privakit/worker/server.mjs
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

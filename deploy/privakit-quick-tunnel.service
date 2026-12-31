@@ -1,0 +1,15 @@
+[Unit]
+Description=Privakit temporary Cloudflare Quick Tunnel
+After=network-online.target privakit-web.service
+Requires=privakit-web.service
+
+[Service]
+Type=simple
+User=ubuntu
+Environment=HOME=/home/ubuntu
+ExecStart=/usr/bin/cloudflared tunnel --no-autoupdate --url http://127.0.0.1:8083
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

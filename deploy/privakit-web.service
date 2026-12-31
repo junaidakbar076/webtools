@@ -1,0 +1,15 @@
+[Unit]
+Description=Privakit static web app
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/home/ubuntu/privakit
+Environment=PORT=8083
+ExecStart=/usr/bin/node /home/ubuntu/privakit/server.mjs
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
