@@ -2,6 +2,10 @@
 
 Privacy first browser tool suite built with React, Vite and TypeScript. Files are handled in the browser; the signaling worker only forwards ephemeral WebRTC signaling messages and never accepts file bytes.
 
+## Try Privakit
+
+[Open the public app](https://scores-modes-voltage-qld.trycloudflare.com/)
+
 ## Local setup
 
 1. Install Node.js 20 or newer.
